@@ -1,0 +1,13 @@
+{
+  "owner": "sweilehsalah0",
+  "repo": "dz.json",
+  "record": {
+    "CNAME": "doro.dz.is-a.dev",
+    "description": "DORO — Discover local places and offers",
+    "repo": "https://github.com/sweilehsalah0/DORO",
+    "owner": {
+      "username": "sweilehsalah0",
+      "email": "hello@doro.example"
+    }
+  }
+}
